@@ -1,4 +1,4 @@
-const CACHE_NAME = "ps3-home-button-helper-v8";
+const CACHE_NAME = "ps3-home-button-helper-v9";
 const APP_SHELL = [
   "./",
   "./index.html",
