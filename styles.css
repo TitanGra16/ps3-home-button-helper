@@ -1,19 +1,19 @@
 :root {
   color-scheme: light;
-  --bg: #e9edf0; --ink: #202a35; --muted: #526170; --line: #aeb9c4;
-  --accent: #245c90; --accent-strong: #245c90; --accent-soft: #e8eef4;
+  --bg: #f2f2f7; --ink: #1c1c1e; --muted: #636366; --line: #c7c7cc;
+  --accent: #0062cc; --accent-strong: #0062cc; --accent-soft: #e9f2ff;
   --warning: #9c3928; --button-text: #ffffff; --panel-bg: #ffffff;
-  --input-bg: #ffffff; --preview-bg: #f0f3f6; --icon-hover: #d7e3ef;
-  --placeholder: #687786; --focus-ring: #245c90; --button-bg: #245c90; --button-hover: #19466f;
+  --input-bg: #ffffff; --preview-bg: #f2f2f7; --icon-hover: #dceaff;
+  --placeholder: #687786; --focus-ring: #0062cc; --button-bg: #0062cc; --button-hover: #0054b5;
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #15181c; --ink: #edf0f3; --muted: #aab4bf; --line: #454d57;
-  --accent: #9dc8f0; --accent-strong: #a9d0f5; --accent-soft: #252e38;
-  --warning: #ffb49e; --button-text: #15202b; --panel-bg: #1d2228;
-  --input-bg: #151a20; --preview-bg: #171c22; --icon-hover: #354454;
-  --placeholder: #8995a2; --focus-ring: #9dc8f0; --button-bg: #a9d0f5; --button-hover: #c4e1fc;
+  --bg: #1c1c1e; --ink: #f5f5f7; --muted: #aeaeb2; --line: #48484a;
+  --accent: #64aaff; --accent-strong: #64aaff; --accent-soft: #30343b;
+  --warning: #ffb49e; --button-text: #101820; --panel-bg: #2c2c2e;
+  --input-bg: #1c1c1e; --preview-bg: #232325; --icon-hover: #394557;
+  --placeholder: #8995a2; --focus-ring: #64aaff; --button-bg: #64aaff; --button-hover: #8bbfff;
 }
 
 * {
@@ -477,11 +477,11 @@ code {
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
-  --bg: #15181c; --ink: #edf0f3; --muted: #aab4bf; --line: #454d57;
-  --accent: #9dc8f0; --accent-strong: #a9d0f5; --accent-soft: #252e38;
-  --warning: #ffb49e; --button-text: #15202b; --panel-bg: #1d2228;
-  --input-bg: #151a20; --preview-bg: #171c22; --icon-hover: #354454;
-  --placeholder: #8995a2; --focus-ring: #9dc8f0; --button-bg: #a9d0f5; --button-hover: #c4e1fc;
+  --bg: #1c1c1e; --ink: #f5f5f7; --muted: #aeaeb2; --line: #48484a;
+  --accent: #64aaff; --accent-strong: #64aaff; --accent-soft: #30343b;
+  --warning: #ffb49e; --button-text: #101820; --panel-bg: #2c2c2e;
+  --input-bg: #1c1c1e; --preview-bg: #232325; --icon-hover: #394557;
+  --placeholder: #8995a2; --focus-ring: #64aaff; --button-bg: #64aaff; --button-hover: #8bbfff;
   }
 }
 
@@ -559,3 +559,18 @@ output { font-size: .82rem; }
 button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
 .notes { margin-top: 12px; font-size: .875rem; line-height: 1.55; }
 @media (max-width: 560px) { .app-shell { padding: 12px; } .tool-panel { padding: 20px 16px; } .theme-switcher { grid-column: 2; } }
+
+/* Soft system-style surfaces, without decorative effects. */
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+.tool-panel { border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 4px 20px rgba(0,0,0,.045); }
+.brand-mark { border-radius: 11px; }
+.tool-header { padding-bottom: 18px; }
+.theme-switcher { background: var(--preview-bg); border-radius: 12px; padding: 3px; }
+.theme-option { border-radius: 9px; }
+.theme-option[aria-pressed="true"] { background: var(--panel-bg); border-color: var(--line); }
+input, select, .icon-button, .secondary-button, .install-button { border-radius: 11px; }
+.primary-button { border-radius: 15px; min-height: 56px; }
+.endpoint-preview { border: 0; border-radius: 12px; padding: 12px 14px; }
+.secondary-link { text-decoration: none; }
+.secondary-link:hover { text-decoration: underline; }
+@media (max-width: 560px) { .tool-panel { border-radius: 20px; } }
