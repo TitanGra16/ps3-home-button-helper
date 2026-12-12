@@ -4,7 +4,7 @@ const LEGACY_KEY = "ps3-home-button-helper.address";
 const THEME_STORAGE_KEY = "ps3-home-button-helper.theme";
 const DEFAULT_ADDRESS = "192.168.1.50";
 const COMMAND_PATH = "/pad.ps3?_psbtn_go";
-const THEME_COLORS = { light: "#e9edf0", dark: "#15181c" };
+const THEME_COLORS = { light: "#f2f2f7", dark: "#1c1c1e" };
 
 const form = document.querySelector("#commandForm");
 const consoleSelect = document.querySelector("#consoleSelect");
